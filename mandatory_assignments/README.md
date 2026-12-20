@@ -4,7 +4,7 @@
 
 | Работа | В чём суть |
 |---|---|
-| [`management_Scissors`](management_Scissors) | Руководство для программы “Ножницы" |
+| [`management_scissors`](management_scissors) | Руководство для программы “Ножницы" |
 | [`management_Brackets`](https://github.com/MatveyZhukov/FundamentalsInformationTechnology/tree/main/exams/exam_01-30.09.2026-Word) | Руководство пользователя Brackets |
 | [`unified_Book_Project`](unified_Book_Project) | Таблицы (единая книга проекта), в которой будут импортированные данные, а также умная таблица |
 | [`device_Diagram`](device_Diagram) | Схема устройства материнской платы/схема процессора |
