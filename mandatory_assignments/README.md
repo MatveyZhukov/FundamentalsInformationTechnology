@@ -6,10 +6,10 @@
 
 | Работа | В чём суть |
 |---|---|
-| [`management_scissors`](management_scissors) | Руководство для программы “Ножницы" |
+| [`management_Scissors`](management_Scissors) | Руководство для программы “Ножницы" |
 | [`management_Brackets`](management_Brackets) | Руководство пользователя Brackets |
-| [``]() | Таблицы (единая книга проекта), в которой будут импортированные данные, а также умная таблица |
-| [`homework/04-11-2026/Решение`](homework/04.11.2026/Решение) | Схема устройства материнской платы/схема процессора |
-| [`01-working_with_presentation`](practice/01-working_with_presentation/README.md) | Промежуточные итоги обучения ОИТ (презентация) |
-| [`02-computer_passport`](02-computer_passport) | Паспорт компьютера |
-| [`03-arduino`](03-arduino) | Ссылка на проект Arduino (вывод чисел от 5 до 0) |
+| [`unified_Book_Project`](unified_Book_Project) | Таблицы (единая книга проекта), в которой будут импортированные данные, а также умная таблица |
+| [`device_Diagram`](device_Diagram) | Схема устройства материнской платы/схема процессора |
+| [`01-working_with_presentation`](https://github.com/MatveyZhukov/FundamentalsInformationTechnology/tree/main/practice/01-working_with_presentation) | Промежуточные итоги обучения ОИТ (презентация) |
+| [`02-computer_passport`](https://github.com/MatveyZhukov/FundamentalsInformationTechnology/tree/main/practice/02-computer_passport) | Паспорт компьютера |
+| [`03-arduino`](https://github.com/MatveyZhukov/FundamentalsInformationTechnology/tree/main/practice/03-arduino) | Ссылка на проект Arduino (вывод чисел от 5 до 0) |
